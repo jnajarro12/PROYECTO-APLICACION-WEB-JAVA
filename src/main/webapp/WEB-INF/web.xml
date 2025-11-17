@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app version="6.0"
+         xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd">
+
+    <servlet>
+        <servlet-name>ProductoControlador</servlet-name>
+        <servlet-class>com.mycompany.crudp.controlador.ProductoControlador</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ProductoControlador</servlet-name>
+        <url-pattern>/ProductoControlador</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>LoginControlador</servlet-name>
+        <servlet-class>com.mycompany.crudp.controlador.LoginControlador</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>LoginControlador</servlet-name>
+        <url-pattern>/LoginControlador</url-pattern>
+    </servlet-mapping>
+    
+    <servlet>
+        <servlet-name>CerrarSesionControlador</servlet-name>
+        <servlet-class>com.mycompany.crudp.controlador.CerrarSesionControlador</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>CerrarSesionControlador</servlet-name>
+        <url-pattern>/CerrarSesionControlador</url-pattern>
+    </servlet-mapping>
+    
+    <session-config>
+        <session-timeout>30</session-timeout>
+    </session-config>
+    
+    <welcome-file-list>
+        <welcome-file>vista/login.jsp</welcome-file>
+    </welcome-file-list>
+
+</web-app>
